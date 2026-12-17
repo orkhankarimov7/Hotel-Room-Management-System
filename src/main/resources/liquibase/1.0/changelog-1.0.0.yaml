@@ -1,0 +1,64 @@
+databaseChangeLog:
+  -  changeSet:
+       id: create-booking-table
+       author:  Orkhan Karimov
+       changes:
+         -  createTable:
+              tableName: booking
+              remarks: This is a table information about bookings
+              columns:
+                -  column:
+                     name:  customer_first_name
+                     type:  varchar(50)
+                     constraints:
+                       nullable: false
+
+                - column:
+                    name: customer_last_name
+                    type: varchar(50)
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: customer_email
+                    type: varchar(50)
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: customer_phone_number
+                    type: varchar(20)
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: room_id
+                    type: varchar(20)
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: check_in_date
+                    type: varchar(50)
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: check_out_date
+                    type: varchar(50)
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: number_of_guests
+                    type: int
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: booking_status
+                    type: varchar(50)
+                    constraints:
+                      nullable: false
+
+
