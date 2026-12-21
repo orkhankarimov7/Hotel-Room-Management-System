@@ -1,0 +1,55 @@
+databaseChangeLog:
+  -  changeSet:
+       id: create-rooms-table
+       author:  Orkhan Karimov
+       changes:
+         -  createTable:
+              tableName: lost_and_found
+              remarks: This is a table information about rooms
+              columns:
+                - column:
+                    name: id
+                    type: bigint
+                    autoIncrement: true
+                    constraints:
+                      primaryKey: true
+                      nullable: false
+
+                - column:
+                    name: room_id
+                    type: bigint
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: item_name
+                    type: varchar(100)
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: description
+                    type: varchar(100)
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: found_date
+                    type: date
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: found_by
+                    type: varchar(50)
+                    constraints:
+                      nullable: false
+
+                - column:
+                    name: status
+                    type: varchar(60)
+                    constraints:
+                      nullable: false
+
+
+
