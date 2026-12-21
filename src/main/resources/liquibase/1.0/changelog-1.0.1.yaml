@@ -37,4 +37,10 @@ databaseChangeLog:
                     constraints:
                       nullable: false
 
+                - column:
+                    name: room_id
+                    type: bigint
+                    constraints:
+                      nullable: false
+
 

@@ -14,6 +14,14 @@ databaseChangeLog:
                        nullable: false
 
                 - column:
+                    name: id
+                    type: BIGINT
+                    autoIncrement: true
+                    constraints:
+                      primaryKey: true
+                      nullable: false
+
+                - column:
                     name: customer_last_name
                     type: varchar(50)
                     constraints:
@@ -33,19 +41,19 @@ databaseChangeLog:
 
                 - column:
                     name: room_id
-                    type: varchar(20)
+                    type: bigint
                     constraints:
                       nullable: false
 
                 - column:
                     name: check_in_date
-                    type: varchar(50)
+                    type: date
                     constraints:
                       nullable: false
 
                 - column:
                     name: check_out_date
-                    type: varchar(50)
+                    type: date
                     constraints:
                       nullable: false
 
